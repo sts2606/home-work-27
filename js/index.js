@@ -9,9 +9,9 @@ let activeItem = 0;
 let isSliderMoving = true;
 let initialX = null;
 let initialY = null;
-let timerId = createAutoSlider();
 let mousePressed = false;
 let startX = 0;
+let timerId = createAutoSlider();
 
 function toggleActive() {
   sliderItems[activeItem].classList.toggle('active');
@@ -47,6 +47,7 @@ function onPausePlayClick() {
 function setPause() {
   if (isSliderMoving) {
     pausePLayButton.innerText = 'Play [Spase]';
+    console.log(timerId);
     clearInterval(timerId);
     isSliderMoving = false;
   } else {
