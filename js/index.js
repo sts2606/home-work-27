@@ -62,11 +62,7 @@ function createAutoSliderForChange() {
 }
 
 function changeActiveItemManually(newActiveItem) {
-  let i = 0;
-  while (i <= timerId) {
-    clearInterval(i);
-    i++;
-  }
+  clearInterval(timerId);
 
   toggleActive();
   activeItem = newActiveItem;
